@@ -1,0 +1,109 @@
+/* Import Editorial Serif Font */
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap");
+
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: #ffffff;
+  --foreground: #000000;
+  --font-serif: "Playfair Display", serif;
+
+  /* Light Mode Colors - Fashion Theme */
+  --bg-page: #ffffff;
+  --bg-surface: #f9f9f9;
+  --bg-card: #f0f0f0;
+  --text-primary: #000000;
+  --text-secondary: #3c3c3c;
+  --text-body: #666666;
+  --text-muted: #999999;
+  --accent-primary: #000000;
+  --accent-hover: #333333;
+  --border-light: #e5e5e5;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-serif: "Playfair Display", Georgia, serif;
+}
+
+.dark {
+  --background: #000000;
+  --foreground: #ffffff;
+
+  /* Dark Mode Colors - Fashion Theme */
+  --bg-page: #000000;
+  --bg-surface: #1a1a1a;
+  --bg-card: #2a2a2a;
+  --text-primary: #ffffff;
+  --text-secondary: #e0e0e0;
+  --text-body: #b0b0b0;
+  --text-muted: #808080;
+  --accent-primary: #ffffff;
+  --accent-hover: #cccccc;
+  --border-light: #2a2a2a;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Hero Section Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.animate-spin-slow {
+  animation: spin-slow 20s linear infinite;
+}

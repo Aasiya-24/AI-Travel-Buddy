@@ -1,0 +1,48 @@
+Flask
+Flask-CORS
+Flask-PyMongo
+Flask-JWT-Extended
+python-dotenv
+pymongo
+bcrypt
+email-validator
+requests
+gunicorn
+Werkzeug
+
+# AI & ML
+google-generativeai
+langchain
+anthropic
+
+# Maps & Geolocation
+folium
+geopy
+openstreetmap
+# Caching & Performance
+redis
+celery
+
+# Search & Analytics
+elasticsearch
+
+# Image Processing
+Pillow
+
+# Payment Processing
+stripe
+
+# Monitoring & Logging
+sentry-sdk[flask]
+
+# Testing
+pytest
+pytest-flask
+pytest-cov
+
+# Additional utilities
+python-dateutil
+pytz
+geopy
+googlemaps
+
